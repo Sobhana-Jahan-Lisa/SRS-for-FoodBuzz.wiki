@@ -85,10 +85,53 @@ The product will be operating in an android environment. THE minimum API level w
 1. Users must have an android device in which the android API version is a minimum of 16 or more than 16.
 
 
+# **Chapter 3**
+## **Requirements**
+### 3.1 Functional Requirements
+• 1. a new user
+I want to register my account
+So that, I can get benefitted by the application.
+• Confirmation:
+-Open the application
+-Click on SignUp
+-Enter all required information
+-Click on SignUp
+(a) Success
+User will be directed to the LogIn page
+(b) Failure
+– Email not match with regex, show error: Please provide a valid email
+– Password is less than 6 digits, show error: Password must include at least 6 digits time.
+– Any field left blank, show error: All the fields must be filled up
+– User type not selected, default type will be buyer.
+• 2. As a registered user
+I want to change my password
+So that, I can keep my account secure.
+• Confirmation/Acceptance:
+– Open the profile tab
+– Click on Setting
+– Click on ChangePassword
+– Enter the new password
+– Enter the old password
+– Click on Save
+a) Success
 
 
-
-
+• “Congratulations! your password has been changed. Thanks!” - pop up will show.
+(b) Failure
+• Old password may not match with the given password [now], show error: Please provide your old password
+correctly.
+• New password is less than 6 digits, show error: Password must include at least 6 digits time.
+• Any field left blank, show error: All the fields must be filled up
+• 3. As a restaurant owner
+I will have my own profile
+So that, I can post add new posts.
+• Update the profile
+• Results will be shown via portal.
+• Can visit other restaurant’s profile
+• 4. As an Admin
+I will have full access to the system.
+So that, I can edit update delete any thing.
+I may have full access to the database also.
 # **Chapter 4**
 ## **System Features**
 
